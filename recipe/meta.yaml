@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-propagator-jaeger" %}
-{% set version = "1.46.1" %}
+{% set version = "1.46.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_propagator_jaeger-{{ version }}.tar.gz
-  sha256: e1465d70fe0983274faa5200906aa26c3dcde9ec95e48f8261ab939056d2d547
+  sha256: 4613eeeacd3d7b787a5a6a6a2894e9f883a23c456cde3654d811616e83ea4118
 
 build:
   noarch: python
